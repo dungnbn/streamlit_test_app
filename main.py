@@ -12,8 +12,9 @@ submit_button = st.button("Submit", key="submit_button")
 if submit_button:
   bar =  st.progress(0)
   for i in range(100):
-    time.sleep(0.1)
+    time.sleep(0.05)
     bar.progress(i+1)
+  st.balloons()
   st.success("Form submitted successfully!")
   st.write("Name:", name)
   st.write("Age:", age)
